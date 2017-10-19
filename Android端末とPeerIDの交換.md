@@ -1,1 +1,6 @@
-Welcome to the CelluCon.web wiki!
+Androidのアプリは、自身のGoogleIDでログインし、GoogleDriveにデータコネクション待ちのPeerIDをファイル保存します。
+
+Web画面は［Authorize GoogleID］ボタンで、Androidと同じGoogleIDでログインし、 AndroidによってGoogleDriveに保存されたPeerIDを読みに行って、 そのPeerIDでAndroiｄのPeerデータコネクションに接続しにいきます。
+
+接続したPeerデータコネクションより、AndroidでWeb画面のPeerIDを取得し、 Web画面のPeerメディアコネクションをAndroidからコールします。
+
